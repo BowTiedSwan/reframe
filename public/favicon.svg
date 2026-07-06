@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Reframe">
+  <rect width="128" height="128" rx="34" fill="#14110f"/>
+  <path d="M26 94V28h37c18 0 30 9 30 25 0 10-5 18-15 22l20 19H78L61 78H45v16H26Zm19-32h18c7 0 11-3 11-9s-4-9-11-9H45v18Z" fill="#e5ba6a"/>
+  <path d="M22 22h84v10H32v74H22V22Zm84 84H42V96h54V42h10v64Z" fill="#8faa7d" opacity=".9"/>
+</svg>

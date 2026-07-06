@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Reframe icon">
+  <rect width="512" height="512" rx="112" fill="#14110f"/>
+  <circle cx="256" cy="256" r="198" fill="none" stroke="#3d3026" stroke-width="18"/>
+  <path d="M118 378V112h150c75 0 123 39 123 102 0 43-23 75-63 91l79 73h-82l-66-61h-62v61h-79Zm79-128h73c28 0 45-13 45-36s-17-36-45-36h-73v72Z" fill="#e5ba6a"/>
+  <path d="M92 92h328v42H134v286H92V92Zm328 328H176v-42h202V176h42v244Z" fill="#8faa7d" opacity=".95"/>
+</svg>
